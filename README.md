@@ -1,4 +1,19 @@
+<div align="center">
+
 # Cloud Engineering Portfolio
+### AWS Foundations · Security · Lifecycle Evidence
+
+![edition: engineering portfolio](https://img.shields.io/badge/edition-engineering%20portfolio-22d3ee?style=flat-square)
+![foundation: AWS](https://img.shields.io/badge/foundation-AWS-2563eb?style=flat-square)
+
+[License](LICENSE)
+
+</div>
+
+[Start here](#start-here) · [Portfolio structure](#portfolio-structure) · [What a finished project demonstrates](#what-a-finished-project-demonstrates) · [Cost discipline](#cost-discipline) · [Connected engineering work](#connected-engineering-work) · [Progression](#progression)
+
+---
+
 **Scott Renny · Hands-on cloud engineering and security · AWS first**
 
 A growing portfolio of cloud systems designed, built, secured, validated, and cleaned up with clear engineering evidence. AWS is the starting point, followed by Azure and GCP; multi-cloud work will follow demonstrated needs and completed provider foundations.
