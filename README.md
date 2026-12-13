@@ -1,88 +1,82 @@
-<div align="center">
-
 # Cloud Engineering Portfolio
-### AWS Foundations · Multi-Cloud Labs · Security · Lifecycle Evidence
 
-![edition: engineering portfolio](https://img.shields.io/badge/edition-engineering%20portfolio-22d3ee?style=flat-square)
-![foundation: AWS](https://img.shields.io/badge/foundation-AWS-2563eb?style=flat-square)
+**Scott Renny | Cloud engineering · Cybersecurity · DARKSTAR SYSTEMS**
 
-[License](LICENSE)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)](aws/README.md) [![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)](azure/README.md) [![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square)](gcp/README.md) [![OCI](https://img.shields.io/badge/Oracle_Cloud-C74634?style=flat-square)](oci/README.md)
 
-</div>
+[Projects](#engineering-projects) · [Provider tracks](#provider-tracks) · [Architecture](#architecture-and-security) · [Engineering standards](#engineering-standards) · [License](LICENSE)
 
-[Start here](#start-here) · [Portfolio structure](#portfolio-structure) · [What a finished project demonstrates](#what-a-finished-project-demonstrates) · [Cost discipline](#cost-discipline) · [Connected engineering work](#connected-engineering-work) · [Progression](#progression)
+I use this portfolio to document practical cloud engineering: what I built, why I chose the design, what failed, how I validated the fix, and how I controlled cost. The work spans live AWS projects and a locally hosted four-provider lab within DARKSTAR SYSTEMS.
 
----
+## Latest milestone — December 13, 2026
 
-**Scott Renny · Hands-on cloud engineering and security · AWS first**
+**[Floci multi-cloud engineering lab](multi-cloud/floci/README.md) — commissioned and operational.**
 
-A growing portfolio of cloud systems designed, built, secured, validated, and cleaned up with clear engineering evidence. AWS is the starting point, followed by Azure and GCP; multi-cloud work will follow demonstrated needs and completed provider foundations.
+One centralized Docker deployment on DARKSTAR-MAIN-01 supports AWS, Microsoft Azure, Google Cloud and Oracle Cloud Infrastructure. An authorized laptop accesses the same environment using restricted SSH tunnels. No billable cloud resources were created for commissioning.
 
-**AWS milestone — September 26, 2026:** All five AWS onboarding credit activities are complete: Budgets, EC2, Bedrock, Lambda web app, and RDS/Aurora. **[Family IT Help Desk](aws/projects/family-it-helpdesk/README.md)** remains the retained serverless project, and v0.2 authenticated ticket management is complete after end-to-end lifecycle validation. The disposable Aurora PostgreSQL lab was validated with IAM authentication and SQL operations, then fully removed.
+| Verified capability | AWS | Azure | GCP | OCI |
+|---|---|---|---|---|
+| Storage creation, upload and retrieval | Pass | Pass | Pass | Pass |
+| Persistence after container recreation | Pass | Pass | Pass | Pass |
+| Remote API access | Pass | Pass | Pass | Pass |
+| Automatic startup and post-reboot retrieval | Pass | Pass | Pass | Pass |
+| Resource deletion and HTTP 404 verification | Pass | Pass | Pass | Pass |
 
-The [completion record](aws/COMPLETION-RECORD.md) distinguishes observed results, retained resources, and unverified billing/reward details.
+All four emulator containers reported healthy after reboot; the unified console was accessible. These results demonstrate local storage lifecycle and infrastructure operation, not production cloud equivalence.
 
-**Local multi-cloud milestone — December 13, 2026:** [Floci commissioning](multi-cloud/floci/README.md) is complete for basic storage lifecycle, persistence, restricted remote access and automatic startup across AWS, Azure, GCP and OCI emulators. This is local engineering evidence, not a claim of production cloud deployment.
+## Provider tracks
 
-## Start here
-| Sequence | Project | Engineering focus | Status |
-|---|---|---|---|
-| 1 | [AWS Budgets](aws/fundamentals/aws-budgets/README.md) | Cost visibility and spending controls | Complete · retained |
-| 2 | [EC2](aws/compute/ec2/README.md) | Secure compute lifecycle | Complete · instance/EBS removed |
-| 3 | [RDS/Aurora](aws/projects/rds/README.md) | Managed PostgreSQL, IAM DB authentication, lifecycle and cleanup | Complete · cluster/backups removed |
-| 4 | [Lambda](aws/serverless/lambda/README.md) | Serverless application, authenticated ticket workflow and scoped execution | Complete · Help Desk v0.2 |
-| 5 | [Bedrock](aws/projects/bedrock/README.md) | Bounded foundation-model evaluation | Complete · two-request evaluation |
-| 6 | [Floci multi-cloud lab](multi-cloud/floci/README.md) | Local storage lifecycle, secure remote access and persistence | Complete · basic commissioning |
+| Provider | Live provider evidence | Local lab |
+|---|---|---|
+| [Amazon Web Services](aws/README.md) | Five onboarding activities complete; retained serverless application | Storage lifecycle verified |
+| [Microsoft Azure](azure/README.md) | Foundations planned; CLI installed | Blob storage lifecycle and Cosmos account API verified |
+| [Google Cloud](gcp/README.md) | Foundations planned; CLI installed | Cloud Storage JSON API lifecycle verified |
+| [Oracle Cloud Infrastructure](oci/README.md) | Live deployment not demonstrated | Object Storage REST lifecycle verified |
 
-See the [AWS activity guide](aws/README.md) for eligibility checks and the completion workflow. Completed entries contain recorded outcomes, including the completed RDS/Aurora case study and teardown.
+## Engineering projects
 
-## Portfolio structure
+| Project | Skills demonstrated | Status |
+|---|---|---|
+| [Floci multi-cloud lab](multi-cloud/floci/README.md) | Docker, SSH, persistence, lifecycle testing, troubleshooting | Complete · local commissioning |
+| [Family IT Help Desk](aws/projects/family-it-helpdesk/README.md) | Lambda, API Gateway, Cognito, DynamoDB, SNS, authenticated ticket lifecycle | v0.2 complete · retained |
+| [EC2 secure instance lifecycle](aws/compute/ec2/README.md) | Linux, SSH, IMDSv2, encrypted EBS, teardown | Complete |
+| [Aurora PostgreSQL](aws/projects/rds/README.md) | IAM database authentication, TLS, SQL, cleanup | Complete |
+| [Bedrock evaluation](aws/projects/bedrock/README.md) | Human-reviewed AI security analysis, inference cost awareness | Complete |
+| [AWS Budgets](aws/fundamentals/aws-budgets/README.md) | Cost visibility and alert configuration | Complete · retained |
+| [AWS account baseline](aws/iam-security/account-baseline/README.md) | Root MFA, non-root administration, documented gaps | Initial controls established |
+
+The [AWS completion record](aws/COMPLETION-RECORD.md) preserves the September 2026 milestones, resource disposition and reward evidence. Current live billing and retained-service availability have not been reverified in this documentation update.
+
+## Architecture and security
+
+- [Multi-cloud engineering](multi-cloud/README.md): local-first experimentation, repeatable lifecycle checks and separate live-provider validation.
+- [Architecture decisions](architecture/README.md): trust boundaries, dependencies and design tradeoffs.
+- [BISHOP integration](architecture/bishop-integration.md): planned AI-assisted cloud engineering with bounded permissions and human approval; no deployed integration claimed.
+- [DARKSTAR workstation engineering](https://github.com/scott-renny/project-cerberus-build): host implementation and operational configuration.
+- DARKSTAR-GRC: private governance, security change management, risk and recovery records. No compliance certification is claimed.
+
+## Engineering standards
+
+**Keep it simple.** Reuse existing infrastructure; introduce new components only when a demonstrated requirement warrants them. Prefer free and open-source infrastructure tooling; cloud-provider tools and services are explicit exceptions where needed for learning. Use least privilege, synthetic test data, sanitized evidence and explicit acceptance criteria.
+
+**Cost discipline.** The target is zero additional out-of-pocket cloud cost. Verify current account eligibility, pricing, credits and dependencies before provisioning. Budget alerts are not spending caps. Track actual charges, rewards and cleanup separately. Local hardware and electricity are not free.
+
+**Evidence over claims.** Document implementation, failures, fixes, functional tests, security tests and cleanup. A completed local emulator exercise does not prove live-provider IAM fidelity, performance or service coverage. Independent backup and restore testing remain subject to the DARKSTAR disaster recovery plan.
+
+Use the [project template](templates/PROJECT-TEMPLATE.md) for new work. Publish no credentials, private endpoints, raw account exports or sensitive screenshots.
+
+## Next steps
+
+Continue bounded AWS, Azure, GCP and OCI exercises using the existing lab where appropriate. Evaluate repeatable infrastructure and configuration automation when required. Validate live cloud behavior separately and only after cost and security review. BISHOP integration remains planned.
+
+## Repository layout
+
 ```text
-cloud-engineering-portfolio/
-├── README.md
-├── aws/
-│   ├── fundamentals/
-│   ├── networking/
-│   ├── iam-security/
-│   ├── compute/
-│   ├── serverless/
-│   ├── monitoring/
-│   └── projects/
-├── azure/
-│   ├── entra-id/
-│   ├── networking/
-│   ├── compute/
-│   ├── security/
-│   └── projects/
-├── gcp/
-├── multi-cloud/
-│   └── floci/
-├── architecture/
-└── templates/
+aws/           Live AWS projects and foundations
+azure/         Azure provider track
+gcp/           Google Cloud provider track
+oci/           Oracle Cloud Infrastructure provider track
+multi-cloud/   Shared local lab and cross-provider projects
+architecture/  Design decisions and planned integrations
+templates/     Evidence-based project documentation
 ```
-
-## What a finished project demonstrates
-Each case study explains an objective, architecture, implementation, security decisions, validation results, troubleshooting, cost and cleanup, and lessons learned. Use the [project template](templates/PROJECT-TEMPLATE.md) to connect each claim to a small set of sanitized evidence.
-
-A project is complete when its agreed minimum outcome works, essential security and validation checks pass, and cleanup or explicitly accepted ongoing operation is recorded. Optional enhancements stay in a future-work list and do not reopen a completed milestone. Finish one bounded project before expanding its scope.
-
-Statuses are **Planned**, **In progress**, **Blocked**, and **Complete**. Record blockers precisely. Never substitute a successful resource-creation screenshot for functional validation.
-
-## Cost discipline
-The target is **$0 additional out-of-pocket cost**, not unlimited use of credits. Verify the account plan, eligible credits, expiration, regional pricing, and every dependent service before provisioning. Credits are finite and may not cover every charge. If coverage or cost is uncertain, pause the deployment and complete the design locally.
-
-Keep experiments small, short-lived, and manually controlled. Budget alerts are visibility controls, not a hard spending cap. Record estimated and observed usage separately from credit rewards. Clean up in the same session, then revisit billing after usage data has settled. The budget and Family IT Help Desk services are deliberately retained for use. Exact ongoing charges remain unverified; $0 additional cost is the operating target, not a measured billing claim.
-
-## Connected engineering work
-| Work | Relationship to this portfolio |
-|---|---|
-| [Cyber Operations Center (COC)](https://github.com/scott-renny/cyber-operations-center-engineering-program) | Future cloud telemetry and defensive operations integration. This repository documents cloud architecture and controls; COC owns the operational detection and response perspective. |
-| [Oberon integration note](architecture/oberon-integration.md) | Future AI engineering connection. A related personal AI-assistant project (private for now) may connect here later; no deployed cloud integration is claimed. |
-
-## Progression
-1. Preserve the completed AWS starter milestones and continue cost monitoring for intentionally retained services.
-2. Extend AWS into least-privilege IAM, VPC design, logging, encryption, and repeatable infrastructure.
-3. Plan and establish Azure identity, networking, compute, and security foundations; Azure planning began after completion of the AWS starter activities.
-4. Add GCP foundations and use the commissioned local multi-cloud lab for bounded experiments; validate real-provider behavior separately.
-
-Only delivered results belong in completed-project summaries. Publish concise decisions and representative evidence; keep credentials, raw account exports, private infrastructure details, and sensitive screenshots out of Git.
