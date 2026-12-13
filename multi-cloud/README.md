@@ -1,5 +1,7 @@
-# multi cloud
+# Multi-cloud engineering
 
-Planned cross-cloud projects only when completed provider foundations and a concrete requirement justify them.
+**Status — December 13, 2026:** [Floci local multi-cloud lab](floci/README.md) commissioned across AWS, Azure, Google Cloud and OCI.
 
-**Status:** Planned. No completed implementation is claimed. Add concise case studies with architecture, decisions, validation evidence, and cost closure.
+One centralized deployment provides local storage lifecycle experiments, persistent data, restricted remote access and automatic startup. All four providers passed basic commissioning; advanced services and live-provider equivalence remain unverified.
+
+Keep cross-provider work bounded, use existing infrastructure, avoid duplicate deployments and distinguish local evidence from live cloud evidence. Add projects only as requirements arise.
