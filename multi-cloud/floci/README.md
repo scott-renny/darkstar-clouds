@@ -61,7 +61,7 @@ Manual disk unlocking is required after host reboot. Independent backups and res
 
 ## Related work
 
-- [Workstation engineering record](https://github.com/scott-renny/project-cerberus-build) — deployment and operational configuration.
+- [Workstation engineering record](https://github.com/scott-renny/darkstar-main-01) — deployment and operational configuration.
 - Governance and recovery records are maintained separately in the private DARKSTAR-GRC repository.
 
 Future labs should add only demonstrated requirements and record real-provider validation separately from emulator results.
