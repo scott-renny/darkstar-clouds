@@ -1,5 +1,7 @@
-# gcp
+# Google Cloud (GCP)
 
-Planned third provider track: identity, networking, compute, security, and observability.
+**Status — December 13, 2026:** Local emulator commissioned; live provider foundations remain planned. Google Cloud CLI is installed on the engineering workstation.
 
-**Status:** Planned. No completed implementation is claimed. Add concise case studies with architecture, decisions, validation evidence, and cost closure.
+The [Floci case study](../multi-cloud/floci/README.md) records Cloud Storage JSON API bucket creation, object upload, byte-for-byte retrieval, container recreation persistence, remote access, post-reboot retrieval and cleanup. Local REST testing does not establish live Google Cloud IAM or billing behavior.
+
+Future bounded work: identity, networking, compute, security and observability, with live cost and access checks before provisioning.
