@@ -24,3 +24,11 @@ __pycache__/
 node_modules/
 .DS_Store
 Thumbs.db
+
+# Additional local cloud CLI and automation state
+.azure/
+.config/gcloud/
+.oci/
+*.tfvars.json
+!*.tfvars.example.json
+*.retry
