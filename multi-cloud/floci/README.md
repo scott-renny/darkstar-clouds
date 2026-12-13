@@ -1,10 +1,10 @@
-# Local multi-cloud engineering lab — Floci
+# Local multi-cloud learning lab — Floci
 
 **Status:** Complete (basic commissioning) · **Date:** December 13, 2026
 
 ## Objective
 
-Build a single local environment for AWS, Azure, Google Cloud and Oracle Cloud experimentation without provisioning billable cloud resources. Reuse the existing DARKSTAR workstation and remote-access infrastructure rather than maintain separate deployments on each client.
+Provide a dedicated environment for learning, lab work and experimentation. Build a single local environment for AWS, Azure, Google Cloud and Oracle Cloud experimentation without provisioning billable cloud resources. Reuse the existing DARKSTAR workstation and remote-access infrastructure rather than maintain separate deployments on each client.
 
 ## Architecture
 
