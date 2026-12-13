@@ -5,6 +5,7 @@
 |---|---|
 | Status | Planned / In progress / Blocked / Complete |
 | Provider / services / region | To be decided |
+| Environment | Local emulator / live provider / hybrid |
 | Started / completed | Not started / not completed |
 | Minimum deliverable | Define before implementation |
 | Cost target | $0 additional out-of-pocket |
@@ -42,7 +43,7 @@ Cover identity/least privilege, network exposure, encryption, secrets, logging, 
 Do not manufacture incidents. If none occurred, say so after execution.
 
 ## Cost and cleanup
-Record pricing source/date, region, runtime, configuration, dependency costs, expected usage, observed charges, credits applied, and additional out-of-pocket cost. Unknown is not zero.
+Record pricing source/date, region, runtime, configuration, dependency costs, expected usage, observed charges, credits applied, and additional out-of-pocket cost. Unknown is not zero. For local emulators, record hardware and operational costs separately; do not claim live provider compatibility or billing validation.
 
 | Resource / dependency | Cleanup action or approved retention reason | Verification / date |
 |---|---|---|
@@ -66,4 +67,4 @@ Acceptance date and outcome: pending. Keep optional improvements below; do not t
 List optional enhancements separately from blockers.
 
 ## References and related projects
-Link primary documentation with access date and relevant COC, Oberon, or Ares work. State whether each integration is planned or implemented.
+Link primary documentation with access date and relevant DARKSTAR SYSTEMS, BISHOP, or ARES work. State whether each integration is planned or implemented.
