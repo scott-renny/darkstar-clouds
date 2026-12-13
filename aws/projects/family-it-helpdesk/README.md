@@ -59,7 +59,7 @@ The final UI receipt and matching database screenshot were inspected during the 
 - An accidentally cancelled SNS subscription was restored and confirmed; final email delivery passed.
 
 ## Cost and retained operation
-Target: $0 additional out-of-pocket. The owner chose to keep this useful app available. Lambda, API Gateway, Cognito, DynamoDB, SNS, logging, and the budget are retained intentionally. Actual ongoing cost and the Lambda promotional award have not been verified in the reviewed record. No AI inference is required for v0.1.
+Target: $0 additional out-of-pocket. The owner chose to keep this useful app available. Lambda, API Gateway, Cognito, DynamoDB, SNS, logging, and the budget are retained intentionally. Actual ongoing cost remains unverified. The later AWS completion record confirms the Lambda onboarding activity completed; the individual award amount is not independently established here. No AI inference is required for v0.1.
 
 If retiring the app later, first preserve any needed ticket data privately, then remove the API/function URL/function, table, topic/subscription, user pool/client, project-specific permissions, and unneeded logs. This is a retirement plan, not a teardown already performed.
 
