@@ -1,7 +1,7 @@
-# Azure
+# Microsoft Azure
 
-Planned second provider track. The initial AWS onboarding activities are now complete, so Azure lab planning began September 20, 2026.
+**Status — December 13, 2026:** Local Azure emulator commissioned; live Azure foundations remain planned. Azure CLI is installed on the engineering workstation.
 
-**Status:** Planning started; no Azure implementation is claimed yet.
+The [Floci case study](../multi-cloud/floci/README.md) records successful Blob storage creation, upload, retrieval, persistence, remote API access and cleanup. A Cosmos DB account API response was also verified remotely. This does not demonstrate live Azure deployment or Entra ID enforcement.
 
-The first Azure work should establish the account/free-credit baseline and cost controls before provisioning, then progress through Entra ID/identity, networking, compute, and security. Completed work will be documented as concise case studies with architecture, decisions, validation evidence, and cost/cleanup closure.
+Provider foundations: [identity](entra-id/README.md), [networking](networking/README.md), [compute](compute/README.md), [security](security/README.md), [projects](projects/README.md). Verify account eligibility, pricing and cost controls before live provisioning.
