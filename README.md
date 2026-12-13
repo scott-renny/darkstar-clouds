@@ -67,6 +67,12 @@ The [AWS completion record](aws/COMPLETION-RECORD.md) preserves the September 20
 
 Use the [project template](templates/PROJECT-TEMPLATE.md) for new work. Publish no credentials, private endpoints, raw account exports or sensitive screenshots.
 
+## Operational follow-up
+
+- Confirm AWS administrator MFA and recovery access; review current billing and retained Help Desk availability before further live work.
+- Revalidate Floci remote access after the planned overlay-network migration.
+- Independent backup and restore acceptance remains a DARKSTAR-GRC disaster recovery dependency.
+
 ## Next steps
 
 Continue bounded AWS, Azure, GCP and OCI exercises using the existing lab where appropriate. Evaluate repeatable infrastructure and configuration automation when required. Validate live cloud behavior separately and only after cost and security review. BISHOP integration remains planned.
