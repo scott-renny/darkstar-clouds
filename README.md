@@ -1,12 +1,24 @@
 # DARKSTAR-CLOUDS — Cloud Engineering Portfolio
 
-**Scott Renny | Cloud engineering · Cybersecurity · DARKSTAR SYSTEMS**
+**Multi-cloud engineering · Cloud security · Infrastructure automation**
+
+Scott Renny | Part of [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Portfolio and journal](https://scott-renny.github.io/)
 
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)](aws/README.md) [![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)](azure/README.md) [![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square)](gcp/README.md) [![OCI](https://img.shields.io/badge/Oracle_Cloud-C74634?style=flat-square)](oci/README.md)
 
-[Projects](#engineering-projects) · [Provider tracks](#provider-tracks) · [Architecture](#architecture-and-security) · [Engineering standards](#engineering-standards) · [License](LICENSE)
+[Projects](#engineering-projects) · [Provider tracks](#provider-tracks) · [Learning lab](multi-cloud/floci/README.md) · [Architecture](#architecture-and-security) · [Operational follow-up](#operational-follow-up) · [License](LICENSE)
 
 I use this portfolio to document practical cloud engineering: what I built, why I chose the design, what failed, how I validated the fix, and how I controlled cost. The work spans live AWS projects and a locally hosted four-provider learning lab within DARKSTAR SYSTEMS. DARKSTAR-CLOUDS is a logical engineering domain within DARKSTAR-LABS, not a separate physical system.
+
+## Engineering scope
+
+| Workstream | Current position |
+|---|---|
+| Live cloud engineering | AWS projects completed; Azure, GCP and OCI live foundations planned |
+| Local learning and lab work | Floci commissioned on DARKSTAR-MAIN-01 |
+| Cloud security and cost governance | Documented controls and bounded exercises; operational checks remain open |
+| Infrastructure automation | Requirements-driven future work; no deployed IaC platform claimed |
+| BISHOP | Planned integration, not deployed |
 
 ## Latest milestone — December 13, 2026
 
@@ -76,6 +88,12 @@ Use the [project template](templates/PROJECT-TEMPLATE.md) for new work. Publish 
 ## Next steps
 
 Continue bounded AWS, Azure, GCP and OCI exercises using the existing lab where appropriate. Evaluate repeatable infrastructure and configuration automation when required. Validate live cloud behavior separately and only after cost and security review. BISHOP integration remains planned.
+
+## Related engineering records
+
+- [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) — engineering program and standards.
+- [Engineering dashboard](https://scott-renny.github.io/dashboard/) — public project status snapshot.
+- [Journal](https://scott-renny.github.io/journal/) — implementation narratives and lessons learned.
 
 ## Repository layout
 
