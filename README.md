@@ -52,7 +52,7 @@ The [AWS completion record](aws/COMPLETION-RECORD.md) preserves the September 20
 - [Multi-cloud engineering](multi-cloud/README.md): local-first experimentation, repeatable lifecycle checks and separate live-provider validation.
 - [Architecture decisions](architecture/README.md): trust boundaries, dependencies and design tradeoffs.
 - [BISHOP integration](architecture/bishop-integration.md): planned AI-assisted cloud engineering with bounded permissions and human approval; no deployed integration claimed.
-- [DARKSTAR workstation engineering](https://github.com/scott-renny/project-cerberus-build): host implementation and operational configuration.
+- [DARKSTAR workstation engineering](https://github.com/scott-renny/darkstar-main-01): host implementation and operational configuration.
 - DARKSTAR-GRC: private governance, security change management, risk and recovery records. No compliance certification is claimed.
 
 ## Engineering standards
