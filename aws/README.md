@@ -3,6 +3,10 @@
 
 Start with [Budgets](fundamentals/aws-budgets/README.md), then [EC2](compute/ec2/README.md), [RDS/Aurora](projects/rds/README.md), [Lambda](serverless/lambda/README.md), and [Bedrock](projects/bedrock/README.md).
 
+## Local engineering
+
+The [Floci multi-cloud lab](../multi-cloud/floci/README.md) passed local AWS storage lifecycle and persistence tests on December 13, 2026. This is separate from live AWS evidence.
+
 ## Credit activity entry point
 AWS lists five onboarding activities for additional credits. The account completed all five by September 20, 2026. The final RDS/Aurora activity was validated with a live IAM-authenticated PostgreSQL session before teardown.
 
