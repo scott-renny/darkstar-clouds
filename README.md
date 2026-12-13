@@ -1,4 +1,4 @@
-# Cloud Engineering Portfolio
+# DARKSTAR-CLOUDS — Cloud Engineering Portfolio
 
 **Scott Renny | Cloud engineering · Cybersecurity · DARKSTAR SYSTEMS**
 
@@ -6,11 +6,13 @@
 
 [Projects](#engineering-projects) · [Provider tracks](#provider-tracks) · [Architecture](#architecture-and-security) · [Engineering standards](#engineering-standards) · [License](LICENSE)
 
-I use this portfolio to document practical cloud engineering: what I built, why I chose the design, what failed, how I validated the fix, and how I controlled cost. The work spans live AWS projects and a locally hosted four-provider lab within DARKSTAR SYSTEMS.
+I use this portfolio to document practical cloud engineering: what I built, why I chose the design, what failed, how I validated the fix, and how I controlled cost. The work spans live AWS projects and a locally hosted four-provider learning lab within DARKSTAR SYSTEMS. DARKSTAR-CLOUDS is a logical engineering domain within DARKSTAR-LABS, not a separate physical system.
 
 ## Latest milestone — December 13, 2026
 
-**[Floci multi-cloud engineering lab](multi-cloud/floci/README.md) — commissioned and operational.**
+**[Floci multi-cloud learning lab](multi-cloud/floci/README.md) — commissioned for local lab work and learning.**
+
+Floci is used for education, experimentation, repeatable API exercises and local testing. It is not a production cloud platform or a substitute for live-provider validation.
 
 One centralized Docker deployment on DARKSTAR-MAIN-01 supports AWS, Microsoft Azure, Google Cloud and Oracle Cloud Infrastructure. An authorized laptop accesses the same environment using restricted SSH tunnels. No billable cloud resources were created for commissioning.
 
@@ -37,7 +39,7 @@ All four emulator containers reported healthy after reboot; the unified console 
 
 | Project | Skills demonstrated | Status |
 |---|---|---|
-| [Floci multi-cloud lab](multi-cloud/floci/README.md) | Docker, SSH, persistence, lifecycle testing, troubleshooting | Complete · local commissioning |
+| [Floci multi-cloud lab](multi-cloud/floci/README.md) | Docker, SSH, persistence, lifecycle testing, troubleshooting | Complete · local learning lab commissioning |
 | [Family IT Help Desk](aws/projects/family-it-helpdesk/README.md) | Lambda, API Gateway, Cognito, DynamoDB, SNS, authenticated ticket lifecycle | v0.2 complete · retained |
 | [EC2 secure instance lifecycle](aws/compute/ec2/README.md) | Linux, SSH, IMDSv2, encrypted EBS, teardown | Complete |
 | [Aurora PostgreSQL](aws/projects/rds/README.md) | IAM database authentication, TLS, SQL, cleanup | Complete |
