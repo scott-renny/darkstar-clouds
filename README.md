@@ -1,7 +1,7 @@
 <div align="center">
 
 # Cloud Engineering Portfolio
-### AWS Foundations · Security · Lifecycle Evidence
+### AWS Foundations · Multi-Cloud Labs · Security · Lifecycle Evidence
 
 ![edition: engineering portfolio](https://img.shields.io/badge/edition-engineering%20portfolio-22d3ee?style=flat-square)
 ![foundation: AWS](https://img.shields.io/badge/foundation-AWS-2563eb?style=flat-square)
@@ -18,9 +18,11 @@
 
 A growing portfolio of cloud systems designed, built, secured, validated, and cleaned up with clear engineering evidence. AWS is the starting point, followed by Azure and GCP; multi-cloud work will follow demonstrated needs and completed provider foundations.
 
-**Current status — September 26, 2026:** All five AWS onboarding credit activities are complete: Budgets, EC2, Bedrock, Lambda web app, and RDS/Aurora. **[Family IT Help Desk](aws/projects/family-it-helpdesk/README.md)** remains the retained serverless project, and v0.2 authenticated ticket management is complete after end-to-end lifecycle validation. The disposable Aurora PostgreSQL lab was validated with IAM authentication and SQL operations, then fully removed.
+**AWS milestone — September 26, 2026:** All five AWS onboarding credit activities are complete: Budgets, EC2, Bedrock, Lambda web app, and RDS/Aurora. **[Family IT Help Desk](aws/projects/family-it-helpdesk/README.md)** remains the retained serverless project, and v0.2 authenticated ticket management is complete after end-to-end lifecycle validation. The disposable Aurora PostgreSQL lab was validated with IAM authentication and SQL operations, then fully removed.
 
 The [completion record](aws/COMPLETION-RECORD.md) distinguishes observed results, retained resources, and unverified billing/reward details.
+
+**Local multi-cloud milestone — December 13, 2026:** [Floci commissioning](multi-cloud/floci/README.md) is complete for basic storage lifecycle, persistence, restricted remote access and automatic startup across AWS, Azure, GCP and OCI emulators. This is local engineering evidence, not a claim of production cloud deployment.
 
 ## Start here
 | Sequence | Project | Engineering focus | Status |
@@ -30,6 +32,7 @@ The [completion record](aws/COMPLETION-RECORD.md) distinguishes observed results
 | 3 | [RDS/Aurora](aws/projects/rds/README.md) | Managed PostgreSQL, IAM DB authentication, lifecycle and cleanup | Complete · cluster/backups removed |
 | 4 | [Lambda](aws/serverless/lambda/README.md) | Serverless application, authenticated ticket workflow and scoped execution | Complete · Help Desk v0.2 |
 | 5 | [Bedrock](aws/projects/bedrock/README.md) | Bounded foundation-model evaluation | Complete · two-request evaluation |
+| 6 | [Floci multi-cloud lab](multi-cloud/floci/README.md) | Local storage lifecycle, secure remote access and persistence | Complete · basic commissioning |
 
 See the [AWS activity guide](aws/README.md) for eligibility checks and the completion workflow. Completed entries contain recorded outcomes, including the completed RDS/Aurora case study and teardown.
 
@@ -53,6 +56,7 @@ cloud-engineering-portfolio/
 │   └── projects/
 ├── gcp/
 ├── multi-cloud/
+│   └── floci/
 ├── architecture/
 └── templates/
 ```
@@ -79,6 +83,6 @@ Keep experiments small, short-lived, and manually controlled. Budget alerts are 
 1. Preserve the completed AWS starter milestones and continue cost monitoring for intentionally retained services.
 2. Extend AWS into least-privilege IAM, VPC design, logging, encryption, and repeatable infrastructure.
 3. Plan and establish Azure identity, networking, compute, and security foundations; Azure planning began after completion of the AWS starter activities.
-4. Add GCP foundations, then justify cross-cloud projects through concrete requirements.
+4. Add GCP foundations and use the commissioned local multi-cloud lab for bounded experiments; validate real-provider behavior separately.
 
 Only delivered results belong in completed-project summaries. Publish concise decisions and representative evidence; keep credentials, raw account exports, private infrastructure details, and sensitive screenshots out of Git.
