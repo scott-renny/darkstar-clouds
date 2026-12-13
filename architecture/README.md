@@ -1,5 +1,7 @@
 # Architecture
 
-Store small, versioned diagrams and decision records that explain implemented projects. Label proposed designs explicitly. Show trust boundaries, identity, traffic direction, dependencies, and cost-sensitive components.
+Record implemented designs and proposed decisions separately. Show trust boundaries, identities, dependencies, traffic direction and cost tradeoffs.
 
-[Oberon integration note](oberon-integration.md) · [Project template](../templates/PROJECT-TEMPLATE.md)
+- [Floci local multi-cloud architecture](../multi-cloud/floci/README.md) — commissioned.
+- [BISHOP integration](bishop-integration.md) — planned.
+- [Project template](../templates/PROJECT-TEMPLATE.md).
