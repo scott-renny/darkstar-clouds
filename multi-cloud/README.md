@@ -5,3 +5,7 @@
 This is a learning and lab-work environment, not a production cloud service. One centralized deployment provides local storage lifecycle experiments, persistent data, restricted remote access and automatic startup. All four providers passed basic commissioning; advanced services and live-provider equivalence remain unverified.
 
 Keep cross-provider work bounded, use existing infrastructure, avoid duplicate deployments and distinguish local evidence from live cloud evidence. Add projects only as requirements arise.
+
+## Four-cloud laboratory roadmap
+
+The [curriculum](LAB-CURRICULUM.md) and [lab plans and tracker](LAB-PLANS.md) cover AWS, Azure, GCP and OCI using MAIN-01 and LT-01. Terraform is the primary learning tool; OpenTofu remains preferred for production. [CLD-01](labs/CLD-01/README.md) is ready for workstation execution. Remaining labs and capstones are planned; provider compatibility and official exam objective mapping remain pending. Existing live-cloud evidence is separate from emulation.
