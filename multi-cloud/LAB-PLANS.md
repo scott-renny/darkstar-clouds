@@ -133,3 +133,7 @@ Acceptance: demonstrate the stated behavior with sanitized evidence, record unsu
 - **Disaster recovery** (CLD-02/04/16): Restore synthetic data and verify integrity; no off-site recovery claim.
 - **DevSecOps** (CLD-11/12): Repeatable pipeline with failed-check gate and approved deployment.
 - **AI-assisted security** (CLD-14/18): Human-reviewed synthetic incident summaries and evaluation.
+
+## Execution and consolidation
+
+Use the [prioritized workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) to select deliverables. The matrix records coverage, not a required count of separate deployments. Capstones reuse earlier work. No change to endpoint safety or evidence requirements.
