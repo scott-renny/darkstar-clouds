@@ -58,3 +58,7 @@ Terraform is the approved learning-tool exception to the FOSS infrastructure sta
 | 12 | AI API integration, local inference, evaluation and security | Azure AI Fundamentals, AWS AI Practitioner, Oracle Agentic AI Foundations |
 
 Sequence groups the existing CLD modules by prerequisites; module IDs remain unchanged. Certification names are learning targets, not claims of exam readiness or current exam availability. Check official exam objectives and retirement dates before scheduling exams. Class-aligned A+, Network+ and Azure AI work takes priority when classes resume. Existing AWS formal training pauses remain unchanged. All labs use MAIN-01 and LT-01, with four existing emulators only. Unsupported provider operations are documented, not silently substituted or counted as passed. No new installations or runtime tests are claimed.
+
+## Workstream consolidation
+
+Follow the [DARKSTAR-LABS engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md). The 18 modules and six capstones are reference and integration targets, not independent mandatory deployments. Cover all applicable providers; combine overlapping exercises and reuse verified evidence. The earlier horizontal sequence is a learning guide, not a rigid gate for unrelated work. Repeat provider-specific implementation when differences or learning objectives warrant it; document any omitted or unsupported coverage explicitly.
