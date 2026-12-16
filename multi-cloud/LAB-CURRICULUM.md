@@ -18,7 +18,7 @@ V = verified basic operation; U = unverified. A module is not complete until app
 | CLD-08 | Serverless | Functions, APIs, triggers, errors | U | U | U | U |
 | CLD-09 | Messaging | Queues, events, retries | U | U | U | U |
 | CLD-10 | Containers | Registries, deployment, cleanup | U | U | U | U |
-| CLD-11 | IaC | OpenTofu, Ansible, state, drift, teardown | U | U | U | U |
+| CLD-11 | IaC | Terraform, OpenTofu, Ansible, state, drift, teardown | U | U | U | U |
 | CLD-12 | DevSecOps | CI/CD, scans, deployment | U | U | U | U |
 | CLD-13 | Observability | Metrics, logs, alerts | U | U | U | U |
 | CLD-14 | Security | Findings, detection, response | U | U | U | U |
@@ -36,3 +36,25 @@ Complete each applicable exercise horizontally across all four providers before 
 ## First execution gate
 
 Inspect installed emulator capability inventories and client tooling on both workstations. Record exact supported operations and distinguish advertised support from tested behavior. Reuse commissioning evidence rather than repeating storage CRUD without reason. Start CLD-01 with endpoint safety and portable client configuration. No runtime capability audit or new lab execution is claimed by this document.
+
+
+## Terraform and certification alignment
+
+Terraform is the approved learning-tool exception to the FOSS infrastructure standard; OpenTofu remains preferred for DARKSTAR production. Introduce HCL and Terraform in CLD-01/02, not only CLD-11. Use manual implementation first where it teaches a new concept, then declarative implementation where supported. Avoid duplicating every exercise in OpenTofu; use representative portability checks. Verify provider compatibility, pin versions, isolate dummy credentials and state, and prevent public cloud API access before plan/apply. Never assume emulator compatibility from a provider name.
+
+| Lab sequence | Practical deliverable | Certification alignment |
+|---|---|---|
+| 01 | Workstation tooling, local endpoint safety, HCL, init/validate/plan | A+, Terraform Associate, AZ-900, OCI Foundations |
+| 02 | Four-cloud object storage lifecycle, variables, outputs, destroy | Terraform Associate, AWS SAA, AZ-104, GCP ACE, OCI Architect |
+| 03 | Virtual networks, subnets, routes, DNS, segmentation | Network+, AWS SAA, AZ-104, GCP ACE, OCI Architect |
+| 04 | Identity policies, access tests, secrets and encryption | Security+, AWS Security Specialty, SC-900, SC-300 |
+| 05 | Compute and database lifecycle, dependencies, modules | AWS SAA, AZ-104, GCP ACE, OCI Architect |
+| 06 | Serverless ticket application, queues, events | AWS SAA, GCP ACE, Azure administration |
+| 07 | Container registry and workload lifecycle | CloudOps, GCP ACE, Azure administration |
+| 08 | State, imports, drift, refactoring, representative OpenTofu portability | Terraform Associate, CloudOps |
+| 09 | CI validation, secret scanning, deployment approvals | Terraform Associate, DevSecOps |
+| 10 | Logging, alerts, incident investigation and response | Security+, AWS Security Specialty, SC-200, CloudOps |
+| 11 | Compliance, recovery, integrity and cost modeling | AWS SAA, AWS Security Specialty, ISO 27001, CloudOps |
+| 12 | AI API integration, local inference, evaluation and security | Azure AI Fundamentals, AWS AI Practitioner, Oracle Agentic AI Foundations |
+
+Sequence groups the existing CLD modules by prerequisites; module IDs remain unchanged. Certification names are learning targets, not claims of exam readiness or current exam availability. Check official exam objectives and retirement dates before scheduling exams. Class-aligned A+, Network+ and Azure AI work takes priority when classes resume. Existing AWS formal training pauses remain unchanged. All labs use MAIN-01 and LT-01, with four existing emulators only. Unsupported provider operations are documented, not silently substituted or counted as passed. No new installations or runtime tests are claimed.
