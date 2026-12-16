@@ -26,3 +26,7 @@ Source originally checked September 12, 2026: [AWS — Earning additional credit
 Keep engineering status, reward status, and cost-closure status distinct. A functioning lab can have a pending reward; unresolved resource cleanup remains a completion blocker. Optional enhancements do not reopen accepted milestones.
 
 Use the [template](../templates/PROJECT-TEMPLATE.md) for future case studies.
+
+## Four-cloud laboratory roadmap
+
+The [curriculum](../multi-cloud/LAB-CURRICULUM.md) and [lab plans and tracker](../multi-cloud/LAB-PLANS.md) cover AWS, Azure, GCP and OCI using MAIN-01 and LT-01. Terraform is the primary learning tool; OpenTofu remains preferred for production. [CLD-01](../multi-cloud/labs/CLD-01/README.md) is ready for workstation execution. Remaining labs and capstones are planned; provider compatibility and official exam objective mapping remain pending. Existing live-cloud evidence is separate from emulation.
