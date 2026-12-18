@@ -18,7 +18,7 @@ I use this portfolio to document practical cloud engineering: what I built, why 
 | Local learning and lab work | Floci commissioned on DARKSTAR-MAIN-01 |
 | Cloud security and cost governance | Documented controls and bounded exercises; operational checks remain open |
 | Infrastructure automation | Requirements-driven future work; no deployed IaC platform claimed |
-| BISHOP | Planned integration, not deployed |
+| BISHOP | Owner-led development; cloud integration planned, not deployed |
 
 ## Latest milestone — December 13, 2026
 
@@ -114,3 +114,7 @@ The [curriculum](multi-cloud/LAB-CURRICULUM.md) and [lab plans and tracker](mult
 Cloud exercises are selected through the [DARKSTAR-LABS workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md); reuse evidence and combine overlapping labs. Capstones are integration targets, not new mandatory platforms.
 
 Windows endpoint implementation: [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01). Cloud exercises remain owned by DARKSTAR-CLOUDS.
+
+## December 18 tooling checkpoint
+
+[LT-01 baseline](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/baseline.md) records Terraform installation for learning, CLI versions, Git/GitHub access and Python/editor tooling. These are tooling checks, not a new completed cloud lab or live-provider test. Reuse them in the CLD-01 audit when appropriate. [AUTO-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) is a future orchestration direction, not a deployed cloud IaC service. OpenTofu remains preferred for production; no new billable resources authorized.
