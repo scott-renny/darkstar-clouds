@@ -118,3 +118,5 @@ Windows endpoint implementation: [DARKSTAR-LT-01](https://github.com/scott-renny
 ## December 18 tooling checkpoint
 
 [LT-01 baseline](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/baseline.md) records Terraform installation for learning, CLI versions, Git/GitHub access and Python/editor tooling. These are tooling checks, not a new completed cloud lab or live-provider test. Reuse them in the CLD-01 audit when appropriate. [AUTO-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) is a future orchestration direction, not a deployed cloud IaC service. OpenTofu remains preferred for production; no new billable resources authorized.
+
+December 19 [MAIN-01 toolkit evidence](https://github.com/scott-renny/darkstar-main-01/blob/main/docs/build/commissioning-journal.md#entry-009--engineering-toolkit-and-final-commissioning-health-checkpoint-2026-12-19): Terraform 1.17.3, Ansible core 2.21.7, PowerShell 7.7.1 and Conftest 0.71.1 installed and scoped tests passed; all four Floci provider containers remained healthy. No IaC provider apply, live cloud spend or additional lab completion is claimed.
