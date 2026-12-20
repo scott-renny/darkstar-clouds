@@ -1,11 +1,11 @@
 # DARKSTAR Family IT Help Desk — modernization plan
 
-**Status:** design and source-recovery preparation; not deployed.  
+**Status:** visual refresh deployed and owner-approved; live functional acceptance and closeout pending.  
 **Baseline:** accepted v0.2 ticket lifecycle; retain the live application and its existing trust boundaries.
 
 ## Decision and boundaries
 
-Modernize the existing Family IT Help Desk as a family-facing DARKSTAR SYSTEMS service, not as a second support platform. The [documented baseline](README.md) uses a Lambda Function URL for the frontend, Cognito managed login, API Gateway JWT validation, Lambda, DynamoDB, SNS and CloudWatch. CloudFront is not part of the accepted architecture. The repository currently documents the app but does not contain its deployable source. Live account state, source and billing have **not** been reverified.
+Modernize the existing Family IT Help Desk as a family-facing DARKSTAR SYSTEMS service, not as a second support platform. The [documented baseline](README.md) uses a Lambda Function URL for the frontend, Cognito managed login, API Gateway JWT validation, Lambda, DynamoDB, SNS and CloudWatch. CloudFront is not part of the accepted architecture. The repository currently documents the app but does not contain its deployable source. The Lambda code and managed login style were subsequently reverified and changed as recorded below. Current billing and complete live functional acceptance remain unverified.
 
 The initial change is presentation-only: no new cloud resources, database schema changes, authentication configuration changes, API routes, notification changes, or AI dependencies. Evaluate Cognito branding separately against the actual managed-login configuration, available features and cost. Keep v0.3's optional AI proposal separate from this visual refresh. Verify any actual feature gaps before extending scope.
 
@@ -67,7 +67,7 @@ Inventory the function package type/handler/runtime/version, integration and Fun
 - No new billable infrastructure for the initial refresh; actual costs reviewed.
 - Original package and documented rollback retained privately; public records contain no private family data.
 
-This document is planning evidence only. Existing v0.2 completion results are historical, not a live retest.
+The preparation and release checkpoints below distinguish historical validation, actual deployment evidence and remaining tests. Existing v0.2 completion results are historical, not a fresh live retest.
 
 ## December 19 preparation checkpoint (not deployed)
 
@@ -78,3 +78,11 @@ Source review confirmed that the accepted build already contains an embedded DAR
 Local static validation passed for syntax and unique IDs, and isolated JavaScript simulations passed for approval refresh, ticket submission/reset (including the security warning), all three restored statuses, admin retrieval/update including a failed update, empty/error queue states, and signed-out redirect. These are mocked DOM and API checks only. A usable local browser executable was unavailable, so rendered desktop/mobile inspection and real Cognito/API tests remain pending. A separate offline-only synthetic preview is prepared for owner review; it removes the production authentication and network code and must never be deployed.
 
 **Next gate:** owner visual review, verify the code candidate against the current live revision, package only the reviewed frontend with the untouched backend, then approved deployment and controlled smoke tests. No production resources or settings have changed; no additional infrastructure was provisioned and no live tests or current billing checks are claimed.
+
+## December 19–20 deployment checkpoint
+
+The owner approved both offline visual previews. The Lambda deployment archive and original private rollback archive were SHA-256 verified against the live baseline. The owner performed a code-only update using the current revision guard, waited for completion, and confirmed the deployed package hash matched, with Lambda Active and LastUpdateStatus Successful. The backend remains byte-for-byte unchanged. The owner reviewed and approved the live application appearance.
+
+The existing Cognito managed-login version 2 style was backed up privately (original customized configuration, effective settings and assets). The original style ID and modification timestamp were checked before updates. Two initial asset attempts were rejected: an SVG contained attributes disallowed by the provider; its PNG replacement exceeded the required 4:1 logo aspect ratio. The third candidate retained the approved artwork and used transparent padding for a compliant 3.6:1 PNG logo. AWS accepted the update after the original baseline was rechecked. Read-back showed the expected form and button colors and enabled background, but the global color mode had reverted to LIGHT. The complete merged visual settings were reapplied with DARK and the original nonvisual settings retained; AWS returned DARK. The owner approved the visual outcome. No new infrastructure or user-pool authentication workflow changes were requested.
+
+**Acceptance remains open:** confirm live synthetic ticket persistence, receipt/notification delivery, administrative status transitions and restored ticket state; validate role separation/denial paths and review cost. The recovered code and branding backups are verified source artifacts, not a tested full service recovery or DynamoDB backup. Keep production artifacts and family records private. No claim of end-to-end functional completion or additional service implementation is made here.
