@@ -1,6 +1,6 @@
 # DARKSTAR Family IT Help Desk — modernization plan
 
-**Status:** visual refresh deployed and owner-approved; live functional acceptance and closeout pending.  
+**Status:** visual refresh deployed and owner-approved; positive end-to-end smoke test owner-verified. Role-separation and cost review remain open.  
 **Baseline:** accepted v0.2 ticket lifecycle; retain the live application and its existing trust boundaries.
 
 ## Decision and boundaries
@@ -85,4 +85,8 @@ The owner approved both offline visual previews. The Lambda deployment archive a
 
 The existing Cognito managed-login version 2 style was backed up privately (original customized configuration, effective settings and assets). The original style ID and modification timestamp were checked before updates. Two initial asset attempts were rejected: an SVG contained attributes disallowed by the provider; its PNG replacement exceeded the required 4:1 logo aspect ratio. The third candidate retained the approved artwork and used transparent padding for a compliant 3.6:1 PNG logo. AWS accepted the update after the original baseline was rechecked. Read-back showed the expected form and button colors and enabled background, but the global color mode had reverted to LIGHT. The complete merged visual settings were reapplied with DARK and the original nonvisual settings retained; AWS returned DARK. The owner approved the visual outcome. No new infrastructure or user-pool authentication workflow changes were requested.
 
-**Acceptance remains open:** confirm live synthetic ticket persistence, receipt/notification delivery, administrative status transitions and restored ticket state; validate role separation/denial paths and review cost. The recovered code and branding backups are verified source artifacts, not a tested full service recovery or DynamoDB backup. Keep production artifacts and family records private. No claim of end-to-end functional completion or additional service implementation is made here.
+**Acceptance checkpoint (December 20):** the owner verified the instructed synthetic security-category ticket test: Critical priority and security warning, expected notification, administrative queue retrieval, transition through In Progress to Resolved, and restored status after refresh. The resolved synthetic record is the acceptance artifact. Independent role separation/denial-path tests and cost review remain open. The recovered code and branding backups are verified source artifacts, not a tested full service recovery or DynamoDB backup. Keep production artifacts and family records private. No claim of end-to-end functional completion or additional service implementation is made here.
+
+## Functional modernization — next bounded increment
+
+Prioritize improvements against the current source before introducing services. Start with admin queue search, status/priority filters and a family-facing self-service troubleshooting resource; security reporting should reuse the existing Critical security category and server-owned priority logic. These are candidates until implemented and tested. Evaluate authenticated, server-scoped personal ticket history separately: no client-side filtering of an administrative list to simulate a user authorization boundary. Device inventory, status reporting, attachments, notes, reminders, automation and AI require separate demonstrated needs, threat/privacy and cost review. Do not add infrastructure merely to expand the feature list.
