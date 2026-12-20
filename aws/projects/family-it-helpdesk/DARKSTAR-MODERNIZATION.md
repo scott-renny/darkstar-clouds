@@ -1,0 +1,70 @@
+# DARKSTAR Family IT Help Desk — modernization plan
+
+**Status:** design and source-recovery preparation; not deployed.  
+**Baseline:** accepted v0.2 ticket lifecycle; retain the live application and its existing trust boundaries.
+
+## Decision and boundaries
+
+Modernize the existing Family IT Help Desk as a family-facing DARKSTAR SYSTEMS service, not as a second support platform. The [documented baseline](README.md) uses a Lambda Function URL for the frontend, Cognito managed login, API Gateway JWT validation, Lambda, DynamoDB, SNS and CloudWatch. CloudFront is not part of the accepted architecture. The repository currently documents the app but does not contain its deployable source. Live account state, source and billing have **not** been reverified.
+
+The initial change is presentation-only: no new cloud resources, database schema changes, authentication configuration changes, API routes, notification changes, or AI dependencies. Evaluate Cognito branding separately against the actual managed-login configuration, available features and cost. Keep v0.3's optional AI proposal separate from this visual refresh. Verify any actual feature gaps before extending scope.
+
+## Visual system
+
+Use the existing DARKSTAR public design as the reference, including its [design layer](https://github.com/scott-renny/scott-renny.github.io/blob/main/assets/css/darkstar.css) and [orbital mark](https://github.com/scott-renny/scott-renny.github.io/blob/main/assets/brand/orbit.svg). Reuse owner-controlled assets locally in the deployment rather than depending on public GitHub or third-party font/CDN requests.
+
+| Role | Dark default | Optional light equivalent |
+|---|---|---|
+| Background | `#0d0f12` | `#f4f2ed` |
+| Surface | `#1e1f24` | `#ffffff` |
+| Secondary surface | `#25282e` | `#e8e4db` |
+| Main text | `#f4f2ed` | `#1e1f24` |
+| Secondary text | `#d6d1c6` | `#5a5f66` |
+| Copper accent | `#d99a63` | `#8a4b20` |
+| Success | `#a2bc96` | `#3f6039` |
+| Warning | `#e7bd69` | `#815100` |
+| Critical/error | `#f09c8e` | `#a33224` |
+| Information | `#9cc6e7` | `#326184` |
+
+Use system fonts with the existing DARKSTAR typography as a reference, generous spacing, readable labels, clear focus indicators and at least 44px control heights. Default to dark. A light option is contingent on auditing actual frontend state management. Design against mobile and desktop layouts; retain meaningful labels alongside status colors and iconography. Keep the family-friendly humor where it does not obscure urgency or instructions. Use a restrained shell, not a SOC-style dashboard for family members.
+
+## State and page coverage
+
+| Existing or documented state | Refresh target |
+|---|---|
+| Public entry | Clear DARKSTAR identity, sign-in action and explanation of family support |
+| Sign-in / registration | Align managed-login brand where supported; never replace Cognito authentication or expose credentials |
+| Pending approval | Clearly distinguish pending approval from error and show only allowed content |
+| Approved request form | Legible labels, helpful validation, clear primary submit action; preserve fields, categories and payload |
+| Submission receipt | Backend-issued ticket ID, priority and authoritative status; keep security-category warning prominent |
+| Ticket progress | Preserve accepted stage gating and the three-state lifecycle; never imply progress before the backend reports it |
+| Administrative list and detail | Responsive readable queue, status controls, loading/empty/error states; preserve server-side authorization and status transitions |
+| Error, signed-out and loading states | Clear plain-language feedback; no raw exception details or sensitive identifiers |
+| Notification presentation | Review separately; preserve existing SNS behavior and verified recipient delivery |
+
+Additional pages (knowledge base, family ticket history, security reporting, service status, asset inventory) and integrations are candidates only. Existing capabilities must be inventoried first. No placeholder controls should imply a feature is implemented when it is not.
+
+## Read-only source recovery and live preflight
+
+Perform on an authorized DARKSTAR workstation using the intended real AWS account/profile; distinguish live AWS endpoints from the local Floci emulator. Confirm account and region privately before all live changes. Use AWS CLI read-only operations to retrieve function metadata and deployment package. AWS Lambda GetFunction supplies a time-limited package URL; download it locally without logging, publishing or sharing that URL. Keep the original package private and unchanged as a rollback artifact, verify its SHA-256 against the reported code hash, and review source before sharing or version-controlling it. The public cloud portfolio repository must not contain raw deployment packages, real ticket records, credentials, environment exports, private endpoints or account-identifying information.
+
+Inventory the function package type/handler/runtime/version, integration and Function URL routing, identity/approval/group checks, existing HTML/CSS/JS, notifications and public/private states. Record a sanitized configuration summary and recovery path. Check current account billing and budget before deployment. Do not add resources during this audit.
+
+## Implementation and release gates
+
+1. Recover the current package and identify the exact frontend entry points; preserve the original code and baseline hash privately.
+2. Implement a shared design layer against the actual HTML and UI states, with minimal markup changes. Preserve element IDs, event bindings, auth callback behavior, payloads, server-side checks and status mapping. Keep frontend assets local; do not adopt unnecessary frameworks or services.
+3. Validate in a local/offline mock with synthetic data before touching AWS. Check desktop/mobile layout, contrast, keyboard focus, readable errors, reduced motion and long ticket text. Treat local mocks as UI checks, not proof of live identity or backend behavior.
+4. Review the diff for secrets, accidental backend changes and regressions. Prepare a scoped deployment and rollback procedure for the detected package type, verifying that the live revision still matches the recovered baseline. Do not overwrite a newer deployment blindly.
+5. Only after approval, deploy the reviewed artifact with existing authorized AWS CLI access. Confirm completion and smoke-test the public entry, pending approval behavior, approved request submission, persistence and notification (explicitly marked synthetic), admin list/detail/status changes, access-denial paths and the three lifecycle states. Confirm a security-category test retains Critical priority and the warning. Never expose real family records in evidence.
+6. If validation fails, restore the verified prior artifact and retest. Document actual before/after results, costs, residual risks and any limitations in appropriate private GRC records. Update the public portfolio/journal only with sanitized evidence.
+
+## Exit criteria
+
+- Actual source inventoried and visual changes reviewed; no production change is claimed until tested.
+- Shared DARKSTAR identity on all supported existing states; family users retain a straightforward experience.
+- No authorization boundary or ticket lifecycle weakened; all relevant negative and functional tests pass.
+- No new billable infrastructure for the initial refresh; actual costs reviewed.
+- Original package and documented rollback retained privately; public records contain no private family data.
+
+This document is planning evidence only. Existing v0.2 completion results are historical, not a live retest.
