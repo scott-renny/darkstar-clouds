@@ -68,3 +68,13 @@ Inventory the function package type/handler/runtime/version, integration and Fun
 - Original package and documented rollback retained privately; public records contain no private family data.
 
 This document is planning evidence only. Existing v0.2 completion results are historical, not a live retest.
+
+## December 19 preparation checkpoint (not deployed)
+
+The owner authenticated a dedicated live-provider CLI profile on LT-01 using short-lived console credentials. Read-only Lambda metadata confirmed an active ZIP package running Node.js 22.x. The owner recovered the complete deployed code privately; its SHA-256 matched the AWS-reported package hash. This is a verified code rollback artifact, **not a database backup or a tested restore**.
+
+Source review confirmed that the accepted build already contains an embedded DARKSTAR orbital mark, landscape, and locally embedded licensed fonts. The candidate consolidates overlapping stylesheet layers into the shared graphite/copper palette, improves responsive layout and readability, adds an optional accessible contrast theme, and retains the family-support humor. The original application and presentation scripts are byte-for-byte unchanged; a small independent presentation script controls theme and status appearance. The backend file is unchanged. Original field identifiers, limits, category and impact values are preserved. Raw source and artifacts are private; no account identifiers or endpoints are included here.
+
+Local static validation passed for syntax and unique IDs, and isolated JavaScript simulations passed for approval refresh, ticket submission/reset (including the security warning), all three restored statuses, admin retrieval/update including a failed update, empty/error queue states, and signed-out redirect. These are mocked DOM and API checks only. A usable local browser executable was unavailable, so rendered desktop/mobile inspection and real Cognito/API tests remain pending. A separate offline-only synthetic preview is prepared for owner review; it removes the production authentication and network code and must never be deployed.
+
+**Next gate:** owner visual review, verify the code candidate against the current live revision, package only the reviewed frontend with the untouched backend, then approved deployment and controlled smoke tests. No production resources or settings have changed; no additional infrastructure was provisioned and no live tests or current billing checks are claimed.
