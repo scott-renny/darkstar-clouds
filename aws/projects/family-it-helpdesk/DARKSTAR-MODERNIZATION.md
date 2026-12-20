@@ -1,11 +1,11 @@
 # DARKSTAR Family IT Help Desk — modernization plan
 
-**Status:** visual refresh deployed and owner-approved; positive end-to-end smoke test owner-verified. Role-separation and cost review remain open.  
+**Status:** visual refresh and Phase 2 functional increment deployed and owner-accepted; positive end-to-end smoke test owner-verified. Independent role-separation and cost review remain open.  
 **Baseline:** accepted v0.2 ticket lifecycle; retain the live application and its existing trust boundaries.
 
 ## Decision and boundaries
 
-Modernize the existing Family IT Help Desk as a family-facing DARKSTAR SYSTEMS service, not as a second support platform. The [documented baseline](README.md) uses a Lambda Function URL for the frontend, Cognito managed login, API Gateway JWT validation, Lambda, DynamoDB, SNS and CloudWatch. CloudFront is not part of the accepted architecture. The repository currently documents the app but does not contain its deployable source. The Lambda code and managed login style were subsequently reverified and changed as recorded below. Current billing and complete live functional acceptance remain unverified.
+Modernize the existing Family IT Help Desk as a family-facing DARKSTAR SYSTEMS service, not as a second support platform. The [documented baseline](README.md) uses a Lambda Function URL for the frontend, Cognito managed login, API Gateway JWT validation, Lambda, DynamoDB, SNS and CloudWatch. CloudFront is not part of the accepted architecture. The repository currently documents the app but does not contain its deployable source. The Lambda code and managed login style were subsequently reverified and changed as recorded below. Current billing and independently documented negative authorization tests remain unverified.
 
 The initial change is presentation-only: no new cloud resources, database schema changes, authentication configuration changes, API routes, notification changes, or AI dependencies. Evaluate Cognito branding separately against the actual managed-login configuration, available features and cost. Keep v0.3's optional AI proposal separate from this visual refresh. Verify any actual feature gaps before extending scope.
 
@@ -90,3 +90,13 @@ The existing Cognito managed-login version 2 style was backed up privately (orig
 ## Functional modernization — next bounded increment
 
 Prioritize improvements against the current source before introducing services. Start with admin queue search, status/priority filters and a family-facing self-service troubleshooting resource; security reporting should reuse the existing Critical security category and server-owned priority logic. These are candidates until implemented and tested. Evaluate authenticated, server-scoped personal ticket history separately: no client-side filtering of an administrative list to simulate a user authorization boundary. Device inventory, status reporting, attachments, notes, reminders, automation and AI require separate demonstrated needs, threat/privacy and cost review. Do not add infrastructure merely to expand the feature list.
+
+### Phase 2 release and acceptance — December 20
+
+The approved frontend-only upgrade added search of the loaded administrative queue, status/priority filters, combined filtering, a matching-ticket counter, reset controls, concise self-service guidance, and a security reporting shortcut using the existing category. No API route, data schema, Lambda backend code, notification flow, Cognito settings or infrastructure was changed. The package and preceding visual release were SHA-256 verified; the live Lambda matched the preceding release before the revision-guarded update. The owner-reported post-deployment verification showed the expected package hash, Active state and Successful update status. The previous release remains available for code rollback. All ten mocked application regression checks and targeted mocked filter/security-shortcut controls passed; automated browser rendering was unavailable. The owner accepted the offline preview and subsequently reported satisfaction with the requested live acceptance checklist. This is owner acceptance, not independent item-by-item test evidence or proof of negative authorization paths.
+
+## Phase 3 candidate — personal ticket history and access review
+
+The source currently restores a single ticket identifier saved in the browser and supports server-side lookup by ticket identifier using ownership or administrator group membership. The administrative list is separate and requires administrator group membership. The lookup handler does not independently require current ApprovedUsers membership for the owner branch; review the intended approval/revocation policy and test it before extending access. This is a source-review observation, not a demonstrated live bypass. Never expose the administrative list to ordinary users for client-side filtering.
+
+Perform a read-only inventory of API Gateway route authorization, the existing DynamoDB key/index schema and approximate item count, and billing configuration. Decide how to implement identity-scoped history, including bounded retrieval, server-verified ownership, minimal returned fields, and approval/revocation checks. Prefer existing resources and avoid creating an index or route before assessing the tradeoff. Complete independent negative role/ownership tests with synthetic accounts and tickets before any expansion of the access boundary. The next phase is planned only; nothing new has been provisioned or deployed.
